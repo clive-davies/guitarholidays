@@ -1,0 +1,6 @@
+# All crawlers, including AI crawlers, can read the full site.
+User-agent: *
+Disallow:
+
+# Change this address when the site gets its own domain.
+Sitemap: https://clive-davies.github.io/guitarholidays/sitemap.xml
