@@ -98,3 +98,16 @@ Lines: 840. Line numbers change after an edit. If a line does not match, search 
 - 103 | desktop menu: added the item MONTEFRIO before this line, above WORKSHOP | later lines move by +13
 - 735-747 | mobile menu: removed the item MONTEFRIO from below WORKSHOP | later lines move by -13
 - 666 | mobile menu: added the item MONTEFRIO before this line, above WORKSHOP | later lines move by +13
+- 71 | site title is now "Clive Davies, Guitarist" | no move
+- 116-210 | desktop menu: in LOCATION, CLIVE DAVIES replaces WORKSHOP, PRICES and TRANSPORT | later lines move by -82
+- 152-158 | desktop menu: top item CONTACT US replaces YOUR GUITAR WORKSHOP | no move
+- 597-691 | mobile menu: in LOCATION, CLIVE DAVIES replaces WORKSHOP, PRICES and TRANSPORT | later lines move by -82
+- 633-639 | mobile menu: top item CONTACT US replaces YOUR GUITAR WORKSHOP | no move
+- 4 | title without workshops | no move
+- 5 | description without the offer | no move
+- 6 | keywords without the offer | no move
+- 215 | main heading | no move
+- 217 | second heading | no move
+- 219 | introduction in the past tense | no move
+- 306 | past tense | no move
+- 308 | offer replaced by one sentence in the past tense | no move

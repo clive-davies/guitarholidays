@@ -90,3 +90,8 @@ Lines: 655. Line numbers change after an edit. If a line does not match, search 
 - 103 | desktop menu: added the item MONTEFRIO before this line, above WORKSHOP | later lines move by +13
 - 550-562 | mobile menu: removed the item MONTEFRIO from below WORKSHOP | later lines move by -13
 - 481 | mobile menu: added the item MONTEFRIO before this line, above WORKSHOP | later lines move by +13
+- 71 | site title is now "Clive Davies, Guitarist" | no move
+- 116-210 | desktop menu: in LOCATION, CLIVE DAVIES replaces WORKSHOP, PRICES and TRANSPORT | later lines move by -82
+- 152-158 | desktop menu: top item CONTACT US replaces YOUR GUITAR WORKSHOP | no move
+- 412-506 | mobile menu: in LOCATION, CLIVE DAVIES replaces WORKSHOP, PRICES and TRANSPORT | later lines move by -82
+- 448-454 | mobile menu: top item CONTACT US replaces YOUR GUITAR WORKSHOP | no move

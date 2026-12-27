@@ -64,3 +64,10 @@ Lines: 504. Line numbers change after an edit. If a line does not match, search 
 - 103 | desktop menu: added the item MONTEFRIO before this line, above WORKSHOP | later lines move by +13
 - 399-411 | mobile menu: removed the item MONTEFRIO from below WORKSHOP | later lines move by -13
 - 330 | mobile menu: added the item MONTEFRIO before this line, above WORKSHOP | later lines move by +13
+- 71 | site title is now "Clive Davies, Guitarist" | no move
+- 116-210 | desktop menu: in LOCATION, CLIVE DAVIES replaces WORKSHOP, PRICES and TRANSPORT | later lines move by -82
+- 152-158 | desktop menu: top item CONTACT US replaces YOUR GUITAR WORKSHOP | no move
+- 261-355 | mobile menu: in LOCATION, CLIVE DAVIES replaces WORKSHOP, PRICES and TRANSPORT | later lines move by -82
+- 297-303 | mobile menu: top item CONTACT US replaces YOUR GUITAR WORKSHOP | no move
+- 183 | removed the offer to arrange transport | no move
+- 183 | removed the workshop holiday | no move

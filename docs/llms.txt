@@ -1,29 +1,19 @@
-# Guitar Workshop Holidays with Clive Davies
+# Clive Davies, Guitarist
 
-> Individual, one-on-one fingerstyle guitar workshops with Clive Davies at his home near Montefrio, Granada, Andalucia, Spain. They are for all levels, from absolute beginner to accomplished player, and are held all year round.
+> Clive Davies is a fingerstyle guitarist, teacher and performer who lives near Montefrio, Granada, Andalucia, Spain. From 2006 he held individual guitar workshops at his home. He no longer offers workshops.
 
-- Teacher: Clive Davies, guitar teacher and performer for over forty years. He has held workshops in Montefrio since 2006.
-- Format: one to three hours per day, designed for each guitarist. Music is in notation and tab. Guitars are available to use.
-- Prices: available upon request. A deposit of 50% confirms a booking, and the balance is payable upon arrival.
-- Bookings and questions: clidaco@gmail.com
-- Location: 4 km from Montefrio. The nearest airport is Granada (50 km from Montefrio). Malaga is 107 km from Montefrio.
+- Experience: he taught the guitar and gave concerts for over forty years, first in South Africa and then in Spain.
+- Contact: clidaco@gmail.com
 
-## Workshops
+## Pages
 
-- [Your guitar workshop](your-guitar-workshop.html): what to expect from a workshop
-- [Type of guitarist](type-of-guitarist.html): the guitarists that the workshops suit
-- [Clive Davies](clive-davies.html): the teacher and his experience
-- [Prices](prices.html): prices, deposit and booking
+- [Home](index.html): overview, past visitors and videos
+- [Clive Davies](clive-davies.html): his experience and concerts
 - [Contact](contact-us.html): email address
-
-## Location
-
-- [Where we are](where-we-are.html): location, map and nearest airports
-- [Transport](transport.html): how to arrive by bus, car or taxi
-- [Montefrio](montefrio.html): the village and its surroundings
 
 ## Optional
 
-- [Home](index.html): overview, visitors and videos
-- [Testimonials](testimonials.html): comments from past guests
+- [Montefrio](montefrio.html): the village and its surroundings
+- [Where we are](where-we-are.html): location and map
+- [Testimonials](testimonials.html): comments from guitarists who came to past workshops
 - [Gallery](gallery.html): photos of guitarists who studied with Clive
