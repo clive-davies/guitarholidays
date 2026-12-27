@@ -1,0 +1,27 @@
+/* Local replacement for the Weebly main.js styles: logo text, desktop submenus, lightbox. */
+
+.dusk-header .logo a { font-size: 18px; font-weight: 400; line-height: 22px; }
+
+@media screen and (min-width: 993px) {
+  .dusk-header .container, .desktop-nav { overflow: visible; }
+  .desktop-nav li { position: relative; }
+  .desktop-nav a:not([href]) { cursor: default; }
+  .desktop-nav .wsite-menu-wrap { position: absolute; top: 100%; left: 0; z-index: 20; width: 200px; }
+  .desktop-nav .wsite-menu .wsite-menu-wrap { top: 0; left: 100%; }
+  .desktop-nav li:hover > .wsite-menu-wrap, .desktop-nav li:focus-within > .wsite-menu-wrap { display: block !important; }
+  .desktop-nav .wsite-menu { float: none; background: #07342a; }
+  .desktop-nav .wsite-menu li { display: block; float: none; }
+  .desktop-nav .wsite-menu a { display: block; position: relative; padding: 12px 24px 12px 14px; color: white; line-height: 18px; }
+  .desktop-nav .wsite-menu a:hover, .desktop-nav .wsite-menu .wsite-nav-current > a { background: #052b22; }
+  .desktop-nav .wsite-menu-arrow { position: absolute; top: 12px; right: 10px; }
+}
+
+.lightbox { position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 1000; display: none; background: rgba(0, 0, 0, 0.85); text-align: center; }
+.lightbox.open { display: block; }
+.lightbox img { position: absolute; top: 0; right: 0; bottom: 0; left: 0; max-width: 90%; max-height: 85%; margin: auto; }
+.lightbox p { position: absolute; right: 0; bottom: 10px; left: 0; color: white; }
+.lightbox button { position: absolute; z-index: 1; width: 50px; height: 50px; padding: 0; border: 0; background: rgba(0, 0, 0, 0.4); color: white; font-size: 36px; line-height: 50px; cursor: pointer; }
+.lightbox .close { top: 10px; right: 10px; }
+.lightbox .prev { top: 50%; left: 10px; margin-top: -25px; }
+.lightbox .next { top: 50%; right: 10px; margin-top: -25px; }
+.lightbox.single .prev, .lightbox.single .next { display: none; }
