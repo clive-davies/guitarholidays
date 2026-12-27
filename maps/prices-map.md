@@ -62,3 +62,15 @@ None.
 - 355-367 | mobile menu: removed the item PRICES from LOCATION | later lines move by -13
 - 393 | mobile menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13
 - 265-277 | price list replaced by "available upon request" | later lines move by -12
+- 128-140 | desktop menu: removed the item PRICES from LOCATION > WORKSHOP | later lines move by -13
+- 198 | desktop menu: added the item PRICES before this line, last in LOCATION | later lines move by +13
+- 381-393 | mobile menu: removed the item PRICES from LOCATION > WORKSHOP | later lines move by -13
+- 451 | mobile menu: added the item PRICES before this line, last in LOCATION | later lines move by +13
+- 198-210 | desktop menu: removed the item PRICES from the end of LOCATION | later lines move by -13
+- 185 | desktop menu: added the item PRICES before this line, above TRANSPORT | later lines move by +13
+- 451-463 | mobile menu: removed the item PRICES from the end of LOCATION | later lines move by -13
+- 438 | mobile menu: added the item PRICES before this line, above TRANSPORT | later lines move by +13
+- 172-184 | desktop menu: removed the item MONTEFRIO from below WORKSHOP | later lines move by -13
+- 103 | desktop menu: added the item MONTEFRIO before this line, above WORKSHOP | later lines move by +13
+- 425-437 | mobile menu: removed the item MONTEFRIO from below WORKSHOP | later lines move by -13
+- 356 | mobile menu: added the item MONTEFRIO before this line, above WORKSHOP | later lines move by +13

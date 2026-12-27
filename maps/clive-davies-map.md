@@ -74,3 +74,15 @@ None.
 - 423-435 | mobile menu: removed the item ACCOMMODATION | later lines move by -13
 - 423-435 | mobile menu: removed the item PRICES from LOCATION | later lines move by -13
 - 461 | mobile menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13
+- 128-140 | desktop menu: removed the item PRICES from LOCATION > WORKSHOP | later lines move by -13
+- 198 | desktop menu: added the item PRICES before this line, last in LOCATION | later lines move by +13
+- 461-473 | mobile menu: removed the item PRICES from LOCATION > WORKSHOP | later lines move by -13
+- 531 | mobile menu: added the item PRICES before this line, last in LOCATION | later lines move by +13
+- 198-210 | desktop menu: removed the item PRICES from the end of LOCATION | later lines move by -13
+- 185 | desktop menu: added the item PRICES before this line, above TRANSPORT | later lines move by +13
+- 531-543 | mobile menu: removed the item PRICES from the end of LOCATION | later lines move by -13
+- 518 | mobile menu: added the item PRICES before this line, above TRANSPORT | later lines move by +13
+- 172-184 | desktop menu: removed the item MONTEFRIO from below WORKSHOP | later lines move by -13
+- 103 | desktop menu: added the item MONTEFRIO before this line, above WORKSHOP | later lines move by +13
+- 505-517 | mobile menu: removed the item MONTEFRIO from below WORKSHOP | later lines move by -13
+- 436 | mobile menu: added the item MONTEFRIO before this line, above WORKSHOP | later lines move by +13

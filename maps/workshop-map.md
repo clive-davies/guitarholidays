@@ -36,3 +36,15 @@ Lines: 481. Line numbers change after an edit. If a line does not match, search 
 - 294-306 | mobile menu: removed the item ACCOMMODATION | later lines move by -13
 - 294-306 | mobile menu: removed the item PRICES from LOCATION | later lines move by -13
 - 332 | mobile menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13
+- 137-149 | desktop menu: removed the item PRICES from LOCATION > WORKSHOP | later lines move by -13
+- 207 | desktop menu: added the item PRICES before this line, last in LOCATION | later lines move by +13
+- 332-344 | mobile menu: removed the item PRICES from LOCATION > WORKSHOP | later lines move by -13
+- 402 | mobile menu: added the item PRICES before this line, last in LOCATION | later lines move by +13
+- 207-219 | desktop menu: removed the item PRICES from the end of LOCATION | later lines move by -13
+- 194 | desktop menu: added the item PRICES before this line, above TRANSPORT | later lines move by +13
+- 402-414 | mobile menu: removed the item PRICES from the end of LOCATION | later lines move by -13
+- 389 | mobile menu: added the item PRICES before this line, above TRANSPORT | later lines move by +13
+- 181-193 | desktop menu: removed the item MONTEFRIO from below WORKSHOP | later lines move by -13
+- 112 | desktop menu: added the item MONTEFRIO before this line, above WORKSHOP | later lines move by +13
+- 376-388 | mobile menu: removed the item MONTEFRIO from below WORKSHOP | later lines move by -13
+- 307 | mobile menu: added the item MONTEFRIO before this line, above WORKSHOP | later lines move by +13

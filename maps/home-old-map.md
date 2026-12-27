@@ -88,3 +88,17 @@ Lines: 780. Line numbers change after an edit. If a line does not match, search 
 - 5 | description without accommodation | no move
 - 279 | introduction without accommodation | no move
 - 377 | removed the sentence about accommodation | no move
+- 128-140 | desktop menu: removed the item PRICES from LOCATION > WORKSHOP | later lines move by -13
+- 198 | desktop menu: added the item PRICES before this line, last in LOCATION | later lines move by +13
+- 631-643 | mobile menu: removed the item PRICES from LOCATION > WORKSHOP | later lines move by -13
+- 701 | mobile menu: added the item PRICES before this line, last in LOCATION | later lines move by +13
+- 198-210 | desktop menu: removed the item PRICES from the end of LOCATION | later lines move by -13
+- 185 | desktop menu: added the item PRICES before this line, above TRANSPORT | later lines move by +13
+- 701-713 | mobile menu: removed the item PRICES from the end of LOCATION | later lines move by -13
+- 688 | mobile menu: added the item PRICES before this line, above TRANSPORT | later lines move by +13
+- 535 | YouTube iframe: added referrerpolicy | no move
+- 548 | YouTube iframe: added referrerpolicy | no move
+- 172-184 | desktop menu: removed the item MONTEFRIO from below WORKSHOP | later lines move by -13
+- 103 | desktop menu: added the item MONTEFRIO before this line, above WORKSHOP | later lines move by +13
+- 675-687 | mobile menu: removed the item MONTEFRIO from below WORKSHOP | later lines move by -13
+- 606 | mobile menu: added the item MONTEFRIO before this line, above WORKSHOP | later lines move by +13
