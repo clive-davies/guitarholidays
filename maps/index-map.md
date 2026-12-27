@@ -70,3 +70,17 @@ Lines: 840. Line numbers change after an edit. If a line does not match, search 
 |---|---|---|
 | 608 | YouTube iframe | `https://www.youtube.com/embed/CDKQNWwmJkk?wmode=opaque` |
 | 621 | YouTube iframe | `https://www.youtube.com/embed/sGjZxWkPs4Q?wmode=opaque` |
+
+## Addendum
+
+- 86 | desktop menu: top item ACCOMMODATION is now LOCATION | no move
+- 90-102 | desktop menu: removed the item ACCOMMODATION | later lines move by -13
+- 90-102 | desktop menu: removed the item PRICES from LOCATION | later lines move by -13
+- 128 | desktop menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13
+- 649 | mobile menu: top item ACCOMMODATION is now LOCATION | no move
+- 653-665 | mobile menu: removed the item ACCOMMODATION | later lines move by -13
+- 653-665 | mobile menu: removed the item PRICES from LOCATION | later lines move by -13
+- 691 | mobile menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13
+- 5 | description without accommodation | no move
+- 390 | introduction without accommodation | no move
+- 390 | removed the sentence about accommodation | no move

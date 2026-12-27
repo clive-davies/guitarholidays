@@ -39,3 +39,14 @@ Lines: 509. Line numbers change after an edit. If a line does not match, search 
 | 71 | Guitar Workshop Holidays in Spain (site name) | `index.html` |
 | 276 | CONTACT US | `contact-us.html` |
 | 276 | clidaco@gmail.com | `mailto:clidaco@gmail.com` |
+
+## Addendum
+
+- 86 | desktop menu: top item ACCOMMODATION is now LOCATION | no move
+- 90-102 | desktop menu: removed the item ACCOMMODATION | later lines move by -13
+- 90-102 | desktop menu: removed the item PRICES from LOCATION | later lines move by -13
+- 128 | desktop menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13
+- 318 | mobile menu: top item ACCOMMODATION is now LOCATION | no move
+- 322-334 | mobile menu: removed the item ACCOMMODATION | later lines move by -13
+- 322-334 | mobile menu: removed the item PRICES from LOCATION | later lines move by -13
+- 360 | mobile menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13

@@ -66,3 +66,14 @@ Lines: 655. Line numbers change after an edit. If a line does not match, search 
 | Line | Type | URL |
 |---|---|---|
 | 285 | Video iframe | `https://www.youtube.com/embed/Mi2pf5wBZvU?wmode=opaque` |
+
+## Addendum
+
+- 86 | desktop menu: top item ACCOMMODATION is now LOCATION | no move
+- 90-102 | desktop menu: removed the item ACCOMMODATION | later lines move by -13
+- 90-102 | desktop menu: removed the item PRICES from LOCATION | later lines move by -13
+- 128 | desktop menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13
+- 464 | mobile menu: top item ACCOMMODATION is now LOCATION | no move
+- 468-480 | mobile menu: removed the item ACCOMMODATION | later lines move by -13
+- 468-480 | mobile menu: removed the item PRICES from LOCATION | later lines move by -13
+- 506 | mobile menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13

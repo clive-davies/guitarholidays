@@ -50,3 +50,15 @@ Lines: 542. Line numbers change after an edit. If a line does not match, search 
 ## External resources
 
 None.
+
+## Addendum
+
+- 86 | desktop menu: top item ACCOMMODATION is now LOCATION | no move
+- 90-102 | desktop menu: removed the item ACCOMMODATION | later lines move by -13
+- 90-102 | desktop menu: removed the item PRICES from LOCATION | later lines move by -13
+- 128 | desktop menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13
+- 351 | mobile menu: top item ACCOMMODATION is now LOCATION | no move
+- 355-367 | mobile menu: removed the item ACCOMMODATION | later lines move by -13
+- 355-367 | mobile menu: removed the item PRICES from LOCATION | later lines move by -13
+- 393 | mobile menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13
+- 265-277 | price list replaced by "available upon request" | later lines move by -12

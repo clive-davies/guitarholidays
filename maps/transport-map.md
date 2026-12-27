@@ -36,3 +36,14 @@ Lines: 502. Line numbers change after an edit. If a line does not match, search 
 | 71 | Guitar Workshop Holidays in Spain (site name) | `index.html` |
 | 276 | www.alsa.es | `http://www.alsa.es` |
 | 276 | +34 609-418468 | `tel:+34%20609-418468` |
+
+## Addendum
+
+- 86 | desktop menu: top item ACCOMMODATION is now LOCATION | no move
+- 90-102 | desktop menu: removed the item ACCOMMODATION | later lines move by -13
+- 90-102 | desktop menu: removed the item PRICES from LOCATION | later lines move by -13
+- 128 | desktop menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13
+- 311 | mobile menu: top item ACCOMMODATION is now LOCATION | no move
+- 315-327 | mobile menu: removed the item ACCOMMODATION | later lines move by -13
+- 315-327 | mobile menu: removed the item PRICES from LOCATION | later lines move by -13
+- 353 | mobile menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13

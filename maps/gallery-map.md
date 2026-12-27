@@ -78,3 +78,14 @@ Lines: 621. Line numbers change after an edit. If a line does not match, search 
 ## External resources
 
 None.
+
+## Addendum
+
+- 86 | desktop menu: top item ACCOMMODATION is now LOCATION | no move
+- 90-102 | desktop menu: removed the item ACCOMMODATION | later lines move by -13
+- 90-102 | desktop menu: removed the item PRICES from LOCATION | later lines move by -13
+- 128 | desktop menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13
+- 430 | mobile menu: top item ACCOMMODATION is now LOCATION | no move
+- 434-446 | mobile menu: removed the item ACCOMMODATION | later lines move by -13
+- 434-446 | mobile menu: removed the item PRICES from LOCATION | later lines move by -13
+- 472 | mobile menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13

@@ -25,3 +25,14 @@ Lines: 481. Line numbers change after an edit. If a line does not match, search 
 | Line | Text | Target |
 |---|---|---|
 | 80 | Guitar Workshop Holidays in Spain (site name) | `index.html` |
+
+## Addendum
+
+- 95 | desktop menu: top item ACCOMMODATION is now LOCATION | no move
+- 99-111 | desktop menu: removed the item ACCOMMODATION | later lines move by -13
+- 99-111 | desktop menu: removed the item PRICES from LOCATION | later lines move by -13
+- 137 | desktop menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13
+- 290 | mobile menu: top item ACCOMMODATION is now LOCATION | no move
+- 294-306 | mobile menu: removed the item ACCOMMODATION | later lines move by -13
+- 294-306 | mobile menu: removed the item PRICES from LOCATION | later lines move by -13
+- 332 | mobile menu: added the item PRICES before this line, in LOCATION > WORKSHOP | later lines move by +13
