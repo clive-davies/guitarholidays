@@ -16,6 +16,8 @@ The aim is a site that works, not a perfect copy of the old one. There is no bui
 | `docs/files/weebly/` | Local copies of Weebly's base styles, jQuery and fonts. Do not edit them. |
 | `docs/llms.txt`, `robots.txt`, `sitemap.xml` | Information for AI agents and search engines |
 | `maps/PAGE-map.md` | A map of each page |
+| `bin/check.sh` | Checks links and tag balance in the pages. Run it before a commit. |
+| `bin/serve.sh` | Serves the site locally, on port 8000 or the port you give |
 
 ## Find something in a page
 
@@ -81,27 +83,11 @@ To add a page, copy an existing one, so that you keep the head, menus and end sc
 
 ## Check before a commit
 
-Run this from the root of the repository. It must print only `done`:
-
-```
-python3 - <<'PY'
-import re, pathlib, urllib.parse as u
-D = pathlib.Path('docs')
-for p in sorted(D.glob('*.html')):
-    s = p.read_text()
-    for a in re.findall(r'''(?:href|src)\s*=\s*["']([^"']+)["']''', s):
-        if re.match(r'(https:|mailto:|tel:|#|javascript:)', a): continue
-        f = u.unquote(re.split(r'[?#]', a)[0])
-        if a.startswith(('/', 'http:')) or not (D / f).exists(): print(p.name, 'bad link:', a)
-    for t in ('div', 'ul', 'li', 'a', 'table'):
-        if len(re.findall(rf'<{t}\b', s)) != s.count(f'</{t}>'): print(p.name, 'tags do not balance:', t)
-print('done')
-PY
-```
+Run `bin/check.sh` from any directory. It must print only `done`.
 
 If you changed JavaScript, run `node --check` on the file.
 
-To look at the site, run `python3 -m http.server 8000 -d docs` and open `http://localhost:8000`. Do not open the pages as files: YouTube then shows error 153.
+To look at the site, run `bin/serve.sh` and open `http://localhost:8000`. Do not open the pages as files: YouTube then shows error 153.
 
 ## Version and commits
 

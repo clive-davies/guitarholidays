@@ -41,3 +41,10 @@ Lines: 314. Line numbers change after an edit. If a line does not match, search 
 | Line | Type | URL |
 |---|---|---|
 | 173 | Map iframe | `https://www.google.com/maps?q=37.323145,-4.0057042&z=6&output=embed` |
+
+## Addendum
+
+- 173 | removed Google map block (wsite-map iframe) from under the heading | later lines move by -1
+- 202 | added spacer 20px and the Google map block after the picture table, before the content end | later lines move by +2
+- 182 | added the Google map block in the text column, directly below the paragraph | later lines move by +1
+- 204-205 | removed the spacer and the Google map block after the picture table | later lines move by -2
