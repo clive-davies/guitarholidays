@@ -1,7 +1,7 @@
 /* Local replacement for the Weebly main.js styles: logo text, desktop submenus, lightbox. */
 
 /* Site version, shown in the top bar of all pages. Before each commit, increase the third number. Change the others only if the user says so. */
-.dusk-header::after { content: "v1.0.9"; position: absolute; right: 8px; bottom: 3px; color: rgba(255, 255, 255, 0.7); font-family: 'Lato', sans-serif; font-size: 10px; line-height: 1; pointer-events: none; }
+.dusk-header::after { content: "v1.0.10"; position: absolute; right: 8px; bottom: 3px; color: rgba(255, 255, 255, 0.7); font-family: 'Lato', sans-serif; font-size: 10px; line-height: 1; pointer-events: none; }
 
 .dusk-header .logo a { font-size: 16px; font-weight: 400; line-height: 20px; }
 
