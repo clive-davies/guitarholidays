@@ -2,5 +2,4 @@
 User-agent: *
 Disallow:
 
-# Change this address when the site gets its own domain.
-Sitemap: https://clive-davies.github.io/guitarholidays/sitemap.xml
+Sitemap: https://www.clivedavies.cc/sitemap.xml

@@ -1,2 +1,2 @@
 # guitarholidays
-Clive Davies Guitar Holidays in Spain
+Clive Davies, Guitarist
