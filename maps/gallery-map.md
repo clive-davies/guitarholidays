@@ -74,3 +74,8 @@ Lines: 431. Line numbers change after an edit. If a line does not match, search 
 |---|---|---|
 | 71 | Clive Davies, Guitarist (site name) | `index.html` |
 | 310, 317 | (31 gallery thumbnails) | `_orig` file of each gallery image, lightbox |
+
+## Addendum
+
+- 317 | 37 photos (images 31-67, one per line, from photos.html rows) added at the end of the gallery; the clear span is now on its own line | later lines move by +38
+- 333-354 | removed 10 added photos that repeat an earlier gallery picture (photos.html rows 30, 35, 83, 87, 96, 107, 110, 114, 117, 119); 58 photos remain (31 old, 27 added), container ids have gaps | later lines move by -10
